@@ -1,9 +1,9 @@
 {
-  "dateKey": "2026-11-29",
+  "dateKey": "2026-11-30",
   "importantPoints": [
-    "最重要：15 years of investing in Colombia’s talent and future（A_GLOBAL）",
-    "次点：高市総理は経済同友会８０周年祝賀会に出席しました（B_JAPAN）",
-    "注目：高市総理は全国都道府県知事会議に出席しました（B_JAPAN）"
+    "最重要：高市総理は経済同友会８０周年祝賀会に出席しました（B_JAPAN）",
+    "次点：高市総理は全国都道府県知事会議に出席しました（B_JAPAN）",
+    "注目：高市総理は未来を選択する会議と面会しました（B_JAPAN）"
   ],
   "implications": [
     "求人広告：景況/規制/AI動向に応じて、配分・訴求軸（給与/働き方/スキル）を微調整する",
@@ -11,17 +11,6 @@
     "BPO：コスト圧力が強い局面ほど、非コア業務の外出し＋自動化で“採用に集中”を作る"
   ],
   "articles": [
-    {
-      "id": "24fcc89fae48",
-      "title": "15 years of investing in Colombia’s talent and future",
-      "category": "A_GLOBAL",
-      "tags": [
-        "生成AI"
-      ],
-      "sourceName": "Google Blog",
-      "summaryShort": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/ima…",
-      "publishedAtJst": "2026-11-27 03:00 JST"
-    },
     {
       "id": "38c6da70a6f7",
       "title": "高市総理は経済同友会８０周年祝賀会に出席しました",
@@ -39,26 +28,6 @@
       "sourceName": "首相官邸",
       "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
       "publishedAtJst": "2026-11-28 02:40 JST"
-    },
-    {
-      "id": "2d7f8b4f8454",
-      "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-      "category": "C_BIZ_AI",
-      "tags": [
-        "生成AI"
-      ],
-      "sourceName": "Hugging Face Blog",
-      "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
-      "publishedAtJst": "2026-11-27 09:00 JST"
-    },
-    {
-      "id": "02a088434703",
-      "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-      "category": "C_BIZ_AI",
-      "tags": [],
-      "sourceName": "Hugging Face Blog",
-      "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
-      "publishedAtJst": "2026-11-26 20:37 JST"
     },
     {
       "id": "f8f7194f73b3",
@@ -86,6 +55,35 @@
       "sourceName": "首相官邸",
       "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
       "publishedAtJst": "2026-11-27 19:00 JST"
+    },
+    {
+      "id": "9b79a2ca7822",
+      "title": "木原内閣官房長官は第６回クマ被害対策等に関する関係閣僚会議を開催しました",
+      "category": "B_JAPAN",
+      "tags": [],
+      "sourceName": "首相官邸",
+      "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
+      "publishedAtJst": "2026-11-27 18:40 JST"
+    },
+    {
+      "id": "c06404231723",
+      "title": "高市総理は第４７回中央防災会議を開催しました",
+      "category": "B_JAPAN",
+      "tags": [],
+      "sourceName": "首相官邸",
+      "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
+      "publishedAtJst": "2026-11-27 18:15 JST"
+    },
+    {
+      "id": "1585715fe5ce",
+      "title": "高市総理は第２９回規制改革推進会議に出席しました",
+      "category": "B_JAPAN",
+      "tags": [
+        "規制"
+      ],
+      "sourceName": "首相官邸",
+      "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
+      "publishedAtJst": "2026-11-27 17:45 JST"
     }
   ]
 }
