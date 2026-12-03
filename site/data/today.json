@@ -1,9 +1,9 @@
 {
-  "dateKey": "2026-12-03",
+  "dateKey": "2026-12-04",
   "importantPoints": [
-    "最重要：Introducing Gemini 4 Live and Gemini 4 Live Translate（A_GLOBAL）",
-    "次点：高市総理は第１８回ＧＸ（グリーン・トランスフォーメーション）実行会議を開催しました（B_JAPAN）",
-    "注目：「書道」のユネスコ無形文化遺産登録に当たっての内閣総理大臣メッセージ（B_JAPAN）"
+    "最重要：Googlebook’s December update makes organizing, multitasking, and gaming easier.（A_GLOBAL）",
+    "次点：高市総理は令和８年第１８回経済財政諮問会議を開催しました（B_JAPAN）",
+    "注目：高市総理はニューレジリエンスフォーラムによる申入れを受けました（B_JAPAN）"
   ],
   "implications": [
     "求人広告：景況/規制/AI動向に応じて、配分・訴求軸（給与/働き方/スキル）を微調整する",
@@ -12,13 +12,69 @@
   ],
   "articles": [
     {
-      "id": "aaac71966cd9",
-      "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
+      "id": "8485dc17d86a",
+      "title": "Googlebook’s December update makes organizing, multitasking, and gaming easier.",
       "category": "A_GLOBAL",
       "tags": [],
       "sourceName": "Google Blog",
       "summaryShort": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/ima…",
-      "publishedAtJst": "2026-12-03 02:00 JST"
+      "publishedAtJst": "2026-12-04 03:30 JST"
+    },
+    {
+      "id": "6a712b4ab708",
+      "title": "高市総理は令和８年第１８回経済財政諮問会議を開催しました",
+      "category": "B_JAPAN",
+      "tags": [],
+      "sourceName": "首相官邸",
+      "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
+      "publishedAtJst": "2026-12-04 03:00 JST"
+    },
+    {
+      "id": "e73dff6bf7f3",
+      "title": "高市総理はニューレジリエンスフォーラムによる申入れを受けました",
+      "category": "B_JAPAN",
+      "tags": [],
+      "sourceName": "首相官邸",
+      "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
+      "publishedAtJst": "2026-12-04 00:00 JST"
+    },
+    {
+      "id": "e0a05f532f44",
+      "title": "Supporting the U.S. government's guidance on post-quantum cryptography",
+      "category": "C_BIZ_AI",
+      "tags": [
+        "生成AI"
+      ],
+      "sourceName": "Google Blog",
+      "summaryShort": "We've long said that the sooner organizations switch to post-quantum c…",
+      "publishedAtJst": "2026-12-03 21:54 JST"
+    },
+    {
+      "id": "89c5d2b005a4",
+      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "category": "C_BIZ_AI",
+      "tags": [],
+      "sourceName": "Hugging Face Blog",
+      "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
+      "publishedAtJst": "2026-12-03 14:01 JST"
+    },
+    {
+      "id": "cf1b74ae80df",
+      "title": "高市総理は自由民主党・地域包括ケアシステム・介護推進議員連盟による提言を受け取りました",
+      "category": "B_JAPAN",
+      "tags": [],
+      "sourceName": "首相官邸",
+      "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
+      "publishedAtJst": "2026-12-03 22:50 JST"
+    },
+    {
+      "id": "25f2863e9034",
+      "title": "高市総理は自由民主党・日本維新の会 行政改革に関する提言を受け取りました",
+      "category": "B_JAPAN",
+      "tags": [],
+      "sourceName": "首相官邸",
+      "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
+      "publishedAtJst": "2026-12-03 20:00 JST"
     },
     {
       "id": "0418294dca33",
@@ -28,60 +84,6 @@
       "sourceName": "首相官邸",
       "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
       "publishedAtJst": "2026-12-03 00:00 JST"
-    },
-    {
-      "id": "85e79a418cd8",
-      "title": "「書道」のユネスコ無形文化遺産登録に当たっての内閣総理大臣メッセージ",
-      "category": "B_JAPAN",
-      "tags": [],
-      "sourceName": "首相官邸",
-      "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
-      "publishedAtJst": "2026-12-02 02:00 JST"
-    },
-    {
-      "id": "622a06fa28d8",
-      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-      "category": "C_BIZ_AI",
-      "tags": [],
-      "sourceName": "Hugging Face Blog",
-      "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
-      "publishedAtJst": "2026-12-03 00:59 JST"
-    },
-    {
-      "id": "1892b127ca8e",
-      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-      "category": "C_BIZ_AI",
-      "tags": [],
-      "sourceName": "Hugging Face Blog",
-      "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
-      "publishedAtJst": "2026-12-03 00:06 JST"
-    },
-    {
-      "id": "a699e12a63ae",
-      "title": "We’re announcing new energy, infrastructure, and community investments in Columbia County, Georgia.",
-      "category": "A_GLOBAL",
-      "tags": [],
-      "sourceName": "Google Blog",
-      "summaryShort": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/ima…",
-      "publishedAtJst": "2026-12-03 01:00 JST"
-    },
-    {
-      "id": "c0b6b6f6ee56",
-      "title": "高市総理は第１０回日本成長戦略会議を開催しました",
-      "category": "B_JAPAN",
-      "tags": [],
-      "sourceName": "首相官邸",
-      "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
-      "publishedAtJst": "2026-12-02 01:40 JST"
-    },
-    {
-      "id": "36ab8abcfde2",
-      "title": "高市総理は北方領土隣接地域振興対策根室管内市町連絡協議会による表敬を受けました",
-      "category": "B_JAPAN",
-      "tags": [],
-      "sourceName": "首相官邸",
-      "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
-      "publishedAtJst": "2026-12-02 01:20 JST"
     }
   ]
 }
