@@ -1,9 +1,9 @@
 {
-  "dateKey": "2026-12-06",
+  "dateKey": "2026-12-07",
   "importantPoints": [
-    "最重要：Googlebook’s December update makes organizing, multitasking, and gaming easier.（A_GLOBAL）",
-    "次点：閣議の概要について（B_JAPAN）",
-    "注目：高市総理は第６回行政改革推進会議を開催しました（B_JAPAN）"
+    "最重要：閣議の概要について（B_JAPAN）",
+    "次点：高市総理は第６回行政改革推進会議を開催しました（B_JAPAN）",
+    "注目：Ash: a leading Physical AI model built for the edge（C_BIZ_AI）"
   ],
   "implications": [
     "求人広告：景況/規制/AI動向に応じて、配分・訴求軸（給与/働き方/スキル）を微調整する",
@@ -11,15 +11,6 @@
     "BPO：コスト圧力が強い局面ほど、非コア業務の外出し＋自動化で“採用に集中”を作る"
   ],
   "articles": [
-    {
-      "id": "8485dc17d86a",
-      "title": "Googlebook’s December update makes organizing, multitasking, and gaming easier.",
-      "category": "A_GLOBAL",
-      "tags": [],
-      "sourceName": "Google Blog",
-      "summaryShort": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/ima…",
-      "publishedAtJst": "2026-12-04 03:30 JST"
-    },
     {
       "id": "c349fde9fff6",
       "title": "閣議の概要について",
@@ -39,17 +30,6 @@
       "publishedAtJst": "2026-12-04 17:35 JST"
     },
     {
-      "id": "e0a05f532f44",
-      "title": "Supporting the U.S. government's guidance on post-quantum cryptography",
-      "category": "C_BIZ_AI",
-      "tags": [
-        "生成AI"
-      ],
-      "sourceName": "Google Blog",
-      "summaryShort": "We've long said that the sooner organizations switch to post-quantum c…",
-      "publishedAtJst": "2026-12-03 21:54 JST"
-    },
-    {
       "id": "294380d1fa5d",
       "title": "Ash: a leading Physical AI model built for the edge",
       "category": "C_BIZ_AI",
@@ -59,33 +39,6 @@
       "sourceName": "Hugging Face Blog",
       "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
       "publishedAtJst": "2026-12-05 00:30 JST"
-    },
-    {
-      "id": "6a712b4ab708",
-      "title": "高市総理は令和８年第１８回経済財政諮問会議を開催しました",
-      "category": "B_JAPAN",
-      "tags": [],
-      "sourceName": "首相官邸",
-      "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
-      "publishedAtJst": "2026-12-04 03:00 JST"
-    },
-    {
-      "id": "e73dff6bf7f3",
-      "title": "高市総理はニューレジリエンスフォーラムによる申入れを受けました",
-      "category": "B_JAPAN",
-      "tags": [],
-      "sourceName": "首相官邸",
-      "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
-      "publishedAtJst": "2026-12-04 00:00 JST"
-    },
-    {
-      "id": "cf1b74ae80df",
-      "title": "高市総理は自由民主党・地域包括ケアシステム・介護推進議員連盟による提言を受け取りました",
-      "category": "B_JAPAN",
-      "tags": [],
-      "sourceName": "首相官邸",
-      "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
-      "publishedAtJst": "2026-12-03 22:50 JST"
     }
   ]
 }
