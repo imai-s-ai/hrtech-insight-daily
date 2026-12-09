@@ -1,9 +1,9 @@
 {
-  "dateKey": "2026-12-08",
+  "dateKey": "2026-12-09",
   "importantPoints": [
-    "最重要：Join Google and Kaggle’s new AI Evaluation Intensive（A_GLOBAL）",
-    "次点：閣議の概要／北朝鮮人権侵害問題啓発週間について（B_JAPAN）",
-    "注目：木原内閣官房長官は第２回ＡＩ・デジタル改革推進会議を開催しました（B_JAPAN）"
+    "最重要：Bringing Nano Banana 3 to Google Flow（A_GLOBAL）",
+    "次点：ＧＺＥＲＯサミット　高市総理ビデオメッセージ（B_JAPAN）",
+    "注目：高市総理は第１１回日本成長戦略会議を開催しました（B_JAPAN）"
   ],
   "implications": [
     "求人広告：景況/規制/AI動向に応じて、配分・訴求軸（給与/働き方/スキル）を微調整する",
@@ -12,15 +12,51 @@
   ],
   "articles": [
     {
-      "id": "be4a6b22ba43",
-      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "id": "17662738ce30",
+      "title": "Bringing Nano Banana 3 to Google Flow",
       "category": "A_GLOBAL",
       "tags": [
         "生成AI"
       ],
       "sourceName": "Google Blog",
       "summaryShort": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/ima…",
-      "publishedAtJst": "2026-12-08 03:00 JST"
+      "publishedAtJst": "2026-12-09 02:00 JST"
+    },
+    {
+      "id": "a56916b30fac",
+      "title": "ＧＺＥＲＯサミット　高市総理ビデオメッセージ",
+      "category": "B_JAPAN",
+      "tags": [],
+      "sourceName": "首相官邸",
+      "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
+      "publishedAtJst": "2026-12-09 04:00 JST"
+    },
+    {
+      "id": "a93310f22b70",
+      "title": "高市総理は第１１回日本成長戦略会議を開催しました",
+      "category": "B_JAPAN",
+      "tags": [],
+      "sourceName": "首相官邸",
+      "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
+      "publishedAtJst": "2026-12-09 01:30 JST"
+    },
+    {
+      "id": "7f54199f24ce",
+      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "category": "C_BIZ_AI",
+      "tags": [],
+      "sourceName": "Hugging Face Blog",
+      "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
+      "publishedAtJst": "2026-12-09 05:06 JST"
+    },
+    {
+      "id": "58b934a41ffd",
+      "title": "Post-quantum SSH on the Hub",
+      "category": "C_BIZ_AI",
+      "tags": [],
+      "sourceName": "Hugging Face Blog",
+      "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
+      "publishedAtJst": "2026-12-08 09:00 JST"
     },
     {
       "id": "b3c408c7831c",
@@ -41,55 +77,13 @@
       "publishedAtJst": "2026-12-08 01:30 JST"
     },
     {
-      "id": "58b934a41ffd",
-      "title": "Post-quantum SSH on the Hub",
-      "category": "C_BIZ_AI",
+      "id": "6beea8712156",
+      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "category": "A_GLOBAL",
       "tags": [],
-      "sourceName": "Hugging Face Blog",
-      "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
-      "publishedAtJst": "2026-12-08 09:00 JST"
-    },
-    {
-      "id": "40bcf391c440",
-      "title": "Harness Adapters for All, Now!",
-      "category": "C_BIZ_AI",
-      "tags": [],
-      "sourceName": "Hugging Face Blog",
-      "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
-      "publishedAtJst": "2026-12-07 09:00 JST"
-    },
-    {
-      "id": "35cfe894650b",
-      "title": "Fitbit Edge adds smarter workout controls, automatic bedtime mode, and more.",
-      "category": "A_GLOBAL",
-      "tags": [
-        "生成AI"
-      ],
       "sourceName": "Google Blog",
       "summaryShort": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/ima…",
-      "publishedAtJst": "2026-12-08 03:00 JST"
-    },
-    {
-      "id": "10a8e707666a",
-      "title": "Pomelli can now turn your photos and video clips into short promo videos.",
-      "category": "A_GLOBAL",
-      "tags": [
-        "生成AI"
-      ],
-      "sourceName": "Google Blog",
-      "summaryShort": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/ima…",
-      "publishedAtJst": "2026-12-08 03:00 JST"
-    },
-    {
-      "id": "1562d070e513",
-      "title": "Relive your favorite 2026 moments with Google Photos Recap",
-      "category": "A_GLOBAL",
-      "tags": [
-        "生成AI"
-      ],
-      "sourceName": "Google Blog",
-      "summaryShort": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/ima…",
-      "publishedAtJst": "2026-12-07 23:00 JST"
+      "publishedAtJst": "2026-12-09 02:00 JST"
     }
   ]
 }
