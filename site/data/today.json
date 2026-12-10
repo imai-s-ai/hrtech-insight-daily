@@ -1,9 +1,9 @@
 {
-  "dateKey": "2026-12-09",
+  "dateKey": "2026-12-10",
   "importantPoints": [
-    "最重要：Bringing Nano Banana 3 to Google Flow（A_GLOBAL）",
-    "次点：ＧＺＥＲＯサミット　高市総理ビデオメッセージ（B_JAPAN）",
-    "注目：高市総理は第１１回日本成長戦略会議を開催しました（B_JAPAN）"
+    "最重要：These organizations are applying AI to climate and nature solutions（A_GLOBAL）",
+    "次点：高市総理はロシアにおける邦人拘束事案についての会見を行いました（B_JAPAN）",
+    "注目：高市総理は日本維新の会・安全保障調査会による提言を受け取りました（B_JAPAN）"
   ],
   "implications": [
     "求人広告：景況/規制/AI動向に応じて、配分・訴求軸（給与/働き方/スキル）を微調整する",
@@ -12,78 +12,82 @@
   ],
   "articles": [
     {
-      "id": "17662738ce30",
-      "title": "Bringing Nano Banana 3 to Google Flow",
+      "id": "9223245df551",
+      "title": "These organizations are applying AI to climate and nature solutions",
       "category": "A_GLOBAL",
       "tags": [
         "生成AI"
       ],
       "sourceName": "Google Blog",
       "summaryShort": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/ima…",
-      "publishedAtJst": "2026-12-09 02:00 JST"
+      "publishedAtJst": "2026-12-10 11:00 JST"
     },
     {
-      "id": "a56916b30fac",
-      "title": "ＧＺＥＲＯサミット　高市総理ビデオメッセージ",
+      "id": "815aac47cc4c",
+      "title": "高市総理はロシアにおける邦人拘束事案についての会見を行いました",
       "category": "B_JAPAN",
       "tags": [],
       "sourceName": "首相官邸",
       "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
-      "publishedAtJst": "2026-12-09 04:00 JST"
+      "publishedAtJst": "2026-12-11 03:00 JST"
     },
     {
-      "id": "a93310f22b70",
-      "title": "高市総理は第１１回日本成長戦略会議を開催しました",
+      "id": "6ddebceac1f1",
+      "title": "高市総理は日本維新の会・安全保障調査会による提言を受け取りました",
       "category": "B_JAPAN",
-      "tags": [],
+      "tags": [
+        "地政学"
+      ],
       "sourceName": "首相官邸",
       "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
-      "publishedAtJst": "2026-12-09 01:30 JST"
+      "publishedAtJst": "2026-12-11 02:15 JST"
     },
     {
-      "id": "7f54199f24ce",
-      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "id": "2a964702e794",
+      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
       "category": "C_BIZ_AI",
       "tags": [],
       "sourceName": "Hugging Face Blog",
       "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
-      "publishedAtJst": "2026-12-09 05:06 JST"
+      "publishedAtJst": "2026-12-10 18:18 JST"
     },
     {
-      "id": "58b934a41ffd",
-      "title": "Post-quantum SSH on the Hub",
+      "id": "4fd2cc89ad01",
+      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
       "category": "C_BIZ_AI",
       "tags": [],
       "sourceName": "Hugging Face Blog",
       "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
-      "publishedAtJst": "2026-12-08 09:00 JST"
+      "publishedAtJst": "2026-12-10 04:14 JST"
     },
     {
-      "id": "b3c408c7831c",
-      "title": "閣議の概要／北朝鮮人権侵害問題啓発週間について",
+      "id": "c5f5154dc0ed",
+      "title": "高市総理は自由民主党・安全保障調査会長等と面会しました",
+      "category": "B_JAPAN",
+      "tags": [
+        "地政学"
+      ],
+      "sourceName": "首相官邸",
+      "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
+      "publishedAtJst": "2026-12-11 02:00 JST"
+    },
+    {
+      "id": "1007f52f34df",
+      "title": "高市総理は北朝鮮からの弾道ミサイルの可能性があるものの発射に関する指示を行いました",
       "category": "B_JAPAN",
       "tags": [],
       "sourceName": "首相官邸",
       "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
-      "publishedAtJst": "2026-12-08 19:00 JST"
+      "publishedAtJst": "2026-12-11 01:09 JST"
     },
     {
-      "id": "67c023b39f22",
-      "title": "木原内閣官房長官は第２回ＡＩ・デジタル改革推進会議を開催しました",
+      "id": "f6a2e336a172",
+      "title": "高市総理は日本維新の会・介護報酬に関する提言申入れを受けました",
       "category": "B_JAPAN",
       "tags": [],
       "sourceName": "首相官邸",
       "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
-      "publishedAtJst": "2026-12-08 01:30 JST"
-    },
-    {
-      "id": "6beea8712156",
-      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-      "category": "A_GLOBAL",
-      "tags": [],
-      "sourceName": "Google Blog",
-      "summaryShort": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/ima…",
-      "publishedAtJst": "2026-12-09 02:00 JST"
+      "publishedAtJst": "2026-12-10 19:15 JST"
     }
   ]
 }
