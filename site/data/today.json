@@ -1,9 +1,9 @@
 {
-  "dateKey": "2026-12-11",
+  "dateKey": "2026-12-12",
   "importantPoints": [
-    "最重要：Dispatch, REPLACED, OKU, and more indie games launch on Googlebooks and more devices.（A_GLOBAL）",
-    "次点：高市総理は第６回総合的な国力から安全保障を考える有識者会議を開催しました（B_JAPAN）",
-    "注目：クリステション・スウェーデン首相に対する高市総理大臣からの祝意の伝達（B_JAPAN）"
+    "最重要：14 of the top Nano Banana trends of 2026（A_GLOBAL）",
+    "次点：高市総理は｢安保関連三文書策定｣に向けた今後の対応についての会見を行いました（B_JAPAN）",
+    "注目：高市総理大臣発ガディ・アイゼンコット・イスラエル首相宛祝辞の発出（B_JAPAN）"
   ],
   "implications": [
     "求人広告：景況/規制/AI動向に応じて、配分・訴求軸（給与/働き方/スキル）を微調整する",
@@ -12,15 +12,49 @@
   ],
   "articles": [
     {
-      "id": "fb1b857333de",
-      "title": "Dispatch, REPLACED, OKU, and more indie games launch on Googlebooks and more devices.",
+      "id": "4c58a71e46ea",
+      "title": "14 of the top Nano Banana trends of 2026",
       "category": "A_GLOBAL",
-      "tags": [
-        "生成AI"
-      ],
+      "tags": [],
       "sourceName": "Google Blog",
       "summaryShort": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/ima…",
-      "publishedAtJst": "2026-12-11 12:00 JST"
+      "publishedAtJst": "2026-12-12 02:00 JST"
+    },
+    {
+      "id": "826b33e77245",
+      "title": "高市総理は｢安保関連三文書策定｣に向けた今後の対応についての会見を行いました",
+      "category": "B_JAPAN",
+      "tags": [],
+      "sourceName": "首相官邸",
+      "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
+      "publishedAtJst": "2026-12-12 07:00 JST"
+    },
+    {
+      "id": "abcbf2e32e93",
+      "title": "高市総理大臣発ガディ・アイゼンコット・イスラエル首相宛祝辞の発出",
+      "category": "B_JAPAN",
+      "tags": [],
+      "sourceName": "首相官邸",
+      "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
+      "publishedAtJst": "2026-12-12 06:50 JST"
+    },
+    {
+      "id": "51f2b3cffcab",
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "category": "C_BIZ_AI",
+      "tags": [],
+      "sourceName": "Hugging Face Blog",
+      "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
+      "publishedAtJst": "2026-12-11 09:00 JST"
+    },
+    {
+      "id": "347d71f1c41d",
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "category": "C_BIZ_AI",
+      "tags": [],
+      "sourceName": "Hugging Face Blog",
+      "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
+      "publishedAtJst": "2026-12-11 09:00 JST"
     },
     {
       "id": "9f126110b8eb",
@@ -43,24 +77,6 @@
       "publishedAtJst": "2026-12-12 01:30 JST"
     },
     {
-      "id": "347d71f1c41d",
-      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-      "category": "C_BIZ_AI",
-      "tags": [],
-      "sourceName": "Hugging Face Blog",
-      "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
-      "publishedAtJst": "2026-12-11 09:00 JST"
-    },
-    {
-      "id": "d144f5d457de",
-      "title": "The Open Data Behind Nemotron Models",
-      "category": "C_BIZ_AI",
-      "tags": [],
-      "sourceName": "Hugging Face Blog",
-      "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
-      "publishedAtJst": "2026-12-11 04:15 JST"
-    },
-    {
       "id": "9ec034af26d6",
       "title": "閣議の概要について（尾﨑正直内閣官房副長官）",
       "category": "B_JAPAN",
@@ -68,26 +84,6 @@
       "sourceName": "首相官邸",
       "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
       "publishedAtJst": "2026-12-11 18:00 JST"
-    },
-    {
-      "id": "815aac47cc4c",
-      "title": "高市総理はロシアにおける邦人拘束事案についての会見を行いました",
-      "category": "B_JAPAN",
-      "tags": [],
-      "sourceName": "首相官邸",
-      "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
-      "publishedAtJst": "2026-12-11 03:00 JST"
-    },
-    {
-      "id": "6ddebceac1f1",
-      "title": "高市総理は日本維新の会・安全保障調査会による提言を受け取りました",
-      "category": "B_JAPAN",
-      "tags": [
-        "地政学"
-      ],
-      "sourceName": "首相官邸",
-      "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
-      "publishedAtJst": "2026-12-11 02:15 JST"
     }
   ]
 }
