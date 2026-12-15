@@ -1,9 +1,9 @@
 {
-  "dateKey": "2026-12-14",
+  "dateKey": "2026-12-16",
   "importantPoints": [
-    "最重要：14 of the top Nano Banana trends of 2026（A_GLOBAL）",
-    "次点：高市総理はＧ２０マイアミ・サミット出席等についての会見を行いました（B_JAPAN）",
-    "注目：木原内閣官房長官は政府主催　拉致問題に関するシンポジウムを開催しました（B_JAPAN）"
+    "最重要：How scientists really use AI, according to new data（A_GLOBAL）",
+    "次点：中西内閣官房副長官は令和８年度産業標準化事業の表彰式を行いました（B_JAPAN）",
+    "注目：閣議の概要について（B_JAPAN）"
   ],
   "implications": [
     "求人広告：景況/規制/AI動向に応じて、配分・訴求軸（給与/働き方/スキル）を微調整する",
@@ -12,80 +12,84 @@
   ],
   "articles": [
     {
-      "id": "4c58a71e46ea",
-      "title": "14 of the top Nano Banana trends of 2026",
-      "category": "A_GLOBAL",
-      "tags": [],
-      "sourceName": "Google Blog",
-      "summaryShort": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/ima…",
-      "publishedAtJst": "2026-12-12 02:00 JST"
-    },
-    {
-      "id": "372487acbde7",
-      "title": "高市総理はＧ２０マイアミ・サミット出席等についての会見を行いました",
-      "category": "B_JAPAN",
-      "tags": [],
-      "sourceName": "首相官邸",
-      "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
-      "publishedAtJst": "2026-12-14 02:20 JST"
-    },
-    {
-      "id": "47222c9bdcb2",
-      "title": "木原内閣官房長官は政府主催　拉致問題に関するシンポジウムを開催しました",
-      "category": "B_JAPAN",
-      "tags": [],
-      "sourceName": "首相官邸",
-      "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
-      "publishedAtJst": "2026-12-12 23:30 JST"
-    },
-    {
-      "id": "4bf7283b08c8",
-      "title": "高市総理は｢安保関連三文書策定｣に向けた今後の対応についての会見を行いました",
-      "category": "B_JAPAN",
-      "tags": [],
-      "sourceName": "首相官邸",
-      "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
-      "publishedAtJst": "2026-12-12 07:00 JST"
-    },
-    {
-      "id": "abcbf2e32e93",
-      "title": "高市総理大臣発ガディ・アイゼンコット・イスラエル首相宛祝辞の発出",
-      "category": "B_JAPAN",
-      "tags": [],
-      "sourceName": "首相官邸",
-      "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
-      "publishedAtJst": "2026-12-12 06:50 JST"
-    },
-    {
-      "id": "9f126110b8eb",
-      "title": "高市総理は第６回総合的な国力から安全保障を考える有識者会議を開催しました",
-      "category": "B_JAPAN",
-      "tags": [
-        "地政学"
-      ],
-      "sourceName": "首相官邸",
-      "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
-      "publishedAtJst": "2026-12-12 03:00 JST"
-    },
-    {
-      "id": "f07c02668673",
-      "title": "クリステション・スウェーデン首相に対する高市総理大臣からの祝意の伝達",
-      "category": "B_JAPAN",
-      "tags": [],
-      "sourceName": "首相官邸",
-      "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
-      "publishedAtJst": "2026-12-12 01:30 JST"
-    },
-    {
-      "id": "ae85202c3477",
-      "title": "10 years of showing our work in health and AI",
+      "id": "a4534d543522",
+      "title": "How scientists really use AI, according to new data",
       "category": "A_GLOBAL",
       "tags": [
         "生成AI"
       ],
       "sourceName": "Google Blog",
       "summaryShort": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/ima…",
-      "publishedAtJst": "2026-12-12 02:00 JST"
+      "publishedAtJst": "2026-12-16 00:00 JST"
+    },
+    {
+      "id": "70105c46f421",
+      "title": "中西内閣官房副長官は令和８年度産業標準化事業の表彰式を行いました",
+      "category": "B_JAPAN",
+      "tags": [],
+      "sourceName": "首相官邸",
+      "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
+      "publishedAtJst": "2026-12-16 01:30 JST"
+    },
+    {
+      "id": "f66e17c7837e",
+      "title": "閣議の概要について",
+      "category": "B_JAPAN",
+      "tags": [],
+      "sourceName": "首相官邸",
+      "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
+      "publishedAtJst": "2026-12-15 18:00 JST"
+    },
+    {
+      "id": "ba2aeecae33d",
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "category": "C_BIZ_AI",
+      "tags": [],
+      "sourceName": "Hugging Face Blog",
+      "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
+      "publishedAtJst": "2026-12-16 00:47 JST"
+    },
+    {
+      "id": "a914997cff1f",
+      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "category": "C_BIZ_AI",
+      "tags": [],
+      "sourceName": "Hugging Face Blog",
+      "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
+      "publishedAtJst": "2026-12-15 09:00 JST"
+    },
+    {
+      "id": "7b1a45eb0a6a",
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "category": "A_GLOBAL",
+      "tags": [
+        "生成AI"
+      ],
+      "sourceName": "Hugging Face Blog",
+      "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
+      "publishedAtJst": "2026-12-16 00:13 JST"
+    },
+    {
+      "id": "77ed80f7ef22",
+      "title": "3 things we learned from 60 million AI interactions",
+      "category": "A_GLOBAL",
+      "tags": [
+        "生成AI"
+      ],
+      "sourceName": "Google Blog",
+      "summaryShort": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/ima…",
+      "publishedAtJst": "2026-12-15 23:00 JST"
+    },
+    {
+      "id": "33d128b5557e",
+      "title": "We’re supporting Georgia’s working forests and building with local timber.",
+      "category": "A_GLOBAL",
+      "tags": [
+        "生成AI"
+      ],
+      "sourceName": "Google Blog",
+      "summaryShort": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/ima…",
+      "publishedAtJst": "2026-12-15 23:00 JST"
     }
   ]
 }
