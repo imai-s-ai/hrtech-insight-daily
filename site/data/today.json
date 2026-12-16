@@ -1,9 +1,9 @@
 {
   "dateKey": "2026-12-16",
   "importantPoints": [
-    "最重要：How scientists really use AI, according to new data（A_GLOBAL）",
-    "次点：中西内閣官房副長官は令和８年度産業標準化事業の表彰式を行いました（B_JAPAN）",
-    "注目：閣議の概要について（B_JAPAN）"
+    "最重要：Gemini Decision 2: A frontier decision model（A_GLOBAL）",
+    "次点：高市総理はＧ２０マイアミ・サミット出席等についての内外記者会見を行いました（B_JAPAN）",
+    "注目：中西内閣官房副長官は令和８年度産業標準化事業の表彰式を行いました（B_JAPAN）"
   ],
   "implications": [
     "求人広告：景況/規制/AI動向に応じて、配分・訴求軸（給与/働き方/スキル）を微調整する",
@@ -12,15 +12,24 @@
   ],
   "articles": [
     {
-      "id": "a4534d543522",
-      "title": "How scientists really use AI, according to new data",
+      "id": "79155542d04e",
+      "title": "Gemini Decision 2: A frontier decision model",
       "category": "A_GLOBAL",
       "tags": [
         "生成AI"
       ],
       "sourceName": "Google Blog",
       "summaryShort": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/ima…",
-      "publishedAtJst": "2026-12-16 00:00 JST"
+      "publishedAtJst": "2026-12-16 06:00 JST"
+    },
+    {
+      "id": "4c51480f67fd",
+      "title": "高市総理はＧ２０マイアミ・サミット出席等についての内外記者会見を行いました",
+      "category": "B_JAPAN",
+      "tags": [],
+      "sourceName": "首相官邸",
+      "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
+      "publishedAtJst": "2026-12-16 03:15 JST"
     },
     {
       "id": "70105c46f421",
@@ -32,13 +41,15 @@
       "publishedAtJst": "2026-12-16 01:30 JST"
     },
     {
-      "id": "f66e17c7837e",
-      "title": "閣議の概要について",
-      "category": "B_JAPAN",
-      "tags": [],
-      "sourceName": "首相官邸",
+      "id": "0eed3d618a97",
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "category": "C_BIZ_AI",
+      "tags": [
+        "生成AI"
+      ],
+      "sourceName": "Hugging Face Blog",
       "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
-      "publishedAtJst": "2026-12-15 18:00 JST"
+      "publishedAtJst": "2026-12-16 03:00 JST"
     },
     {
       "id": "ba2aeecae33d",
@@ -50,46 +61,31 @@
       "publishedAtJst": "2026-12-16 00:47 JST"
     },
     {
-      "id": "a914997cff1f",
-      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
-      "category": "C_BIZ_AI",
+      "id": "f66e17c7837e",
+      "title": "閣議の概要について",
+      "category": "B_JAPAN",
       "tags": [],
-      "sourceName": "Hugging Face Blog",
+      "sourceName": "首相官邸",
       "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
-      "publishedAtJst": "2026-12-15 09:00 JST"
+      "publishedAtJst": "2026-12-15 18:00 JST"
     },
     {
-      "id": "7b1a45eb0a6a",
-      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
-      "category": "A_GLOBAL",
-      "tags": [
-        "生成AI"
-      ],
-      "sourceName": "Hugging Face Blog",
+      "id": "54c461aa8d86",
+      "title": "中国の甘粛省及び寧夏回族自治区で発生した地震を受けた高市内閣総理大臣発習近平・国家主席及び李強・国務院総理への書簡の発出",
+      "category": "B_JAPAN",
+      "tags": [],
+      "sourceName": "首相官邸",
       "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
-      "publishedAtJst": "2026-12-16 00:13 JST"
+      "publishedAtJst": "2026-12-15 08:59 JST"
     },
     {
-      "id": "77ed80f7ef22",
-      "title": "3 things we learned from 60 million AI interactions",
-      "category": "A_GLOBAL",
-      "tags": [
-        "生成AI"
-      ],
-      "sourceName": "Google Blog",
-      "summaryShort": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/ima…",
-      "publishedAtJst": "2026-12-15 23:00 JST"
-    },
-    {
-      "id": "33d128b5557e",
-      "title": "We’re supporting Georgia’s working forests and building with local timber.",
-      "category": "A_GLOBAL",
-      "tags": [
-        "生成AI"
-      ],
-      "sourceName": "Google Blog",
-      "summaryShort": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/ima…",
-      "publishedAtJst": "2026-12-15 23:00 JST"
+      "id": "fc0f0d128d5d",
+      "title": "高市総理はＧ２０マイアミ・サミット出席のためアメリカ合衆国のマイアミを訪問しました-１日目-（２）",
+      "category": "B_JAPAN",
+      "tags": [],
+      "sourceName": "首相官邸",
+      "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
+      "publishedAtJst": "2026-12-14 23:30 JST"
     }
   ]
 }
