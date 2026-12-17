@@ -1,7 +1,7 @@
 {
-  "dateKey": "2026-12-16",
+  "dateKey": "2026-12-17",
   "importantPoints": [
-    "最重要：Gemini Decision 2: A frontier decision model（A_GLOBAL）",
+    "最重要：Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1（A_GLOBAL）",
     "次点：高市総理はＧ２０マイアミ・サミット出席等についての内外記者会見を行いました（B_JAPAN）",
     "注目：中西内閣官房副長官は令和８年度産業標準化事業の表彰式を行いました（B_JAPAN）"
   ],
@@ -12,15 +12,13 @@
   ],
   "articles": [
     {
-      "id": "79155542d04e",
-      "title": "Gemini Decision 2: A frontier decision model",
+      "id": "05865f2fd7b5",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
       "category": "A_GLOBAL",
-      "tags": [
-        "生成AI"
-      ],
+      "tags": [],
       "sourceName": "Google Blog",
       "summaryShort": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/ima…",
-      "publishedAtJst": "2026-12-16 06:00 JST"
+      "publishedAtJst": "2026-12-17 05:00 JST"
     },
     {
       "id": "4c51480f67fd",
@@ -41,24 +39,33 @@
       "publishedAtJst": "2026-12-16 01:30 JST"
     },
     {
-      "id": "0eed3d618a97",
-      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "id": "20e6aab3053d",
+      "title": "Providing schools and parents controls for AI products",
       "category": "C_BIZ_AI",
       "tags": [
         "生成AI"
       ],
-      "sourceName": "Hugging Face Blog",
-      "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
-      "publishedAtJst": "2026-12-16 03:00 JST"
+      "sourceName": "Google Blog",
+      "summaryShort": "We’ve heard clearly from educators, parents, and policymakers that sch…",
+      "publishedAtJst": "2026-12-17 01:16 JST"
     },
     {
-      "id": "ba2aeecae33d",
-      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "id": "19e31c1d63ba",
+      "title": "Hugging Face Memo Series",
       "category": "C_BIZ_AI",
       "tags": [],
       "sourceName": "Hugging Face Blog",
       "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
-      "publishedAtJst": "2026-12-16 00:47 JST"
+      "publishedAtJst": "2026-12-16 21:20 JST"
+    },
+    {
+      "id": "6945975f321e",
+      "title": "高市総理はＧ２０マイアミ・サミット出席のためアメリカ合衆国のマイアミを訪問しました-２日目-",
+      "category": "B_JAPAN",
+      "tags": [],
+      "sourceName": "首相官邸",
+      "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
+      "publishedAtJst": "2026-12-15 19:00 JST"
     },
     {
       "id": "f66e17c7837e",
@@ -77,15 +84,6 @@
       "sourceName": "首相官邸",
       "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
       "publishedAtJst": "2026-12-15 08:59 JST"
-    },
-    {
-      "id": "fc0f0d128d5d",
-      "title": "高市総理はＧ２０マイアミ・サミット出席のためアメリカ合衆国のマイアミを訪問しました-１日目-（２）",
-      "category": "B_JAPAN",
-      "tags": [],
-      "sourceName": "首相官邸",
-      "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
-      "publishedAtJst": "2026-12-14 23:30 JST"
     }
   ]
 }
