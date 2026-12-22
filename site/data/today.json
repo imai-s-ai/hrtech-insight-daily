@@ -1,9 +1,9 @@
 {
-  "dateKey": "2026-12-21",
+  "dateKey": "2026-12-22",
   "importantPoints": [
-    "最重要：Google’s 2026 year in review: Research breakthroughs for the agentic era（A_GLOBAL）",
-    "次点：高市総理は安全保障関連「三文書」閣議決定等についての会見を行いました（B_JAPAN）",
-    "注目：臨時閣議の概要／新たな三文書の策定について（B_JAPAN）"
+    "最重要：Spot market shifts faster with Google Trends in Ask Advisor.（A_GLOBAL）",
+    "次点：閣議の概要について（B_JAPAN）",
+    "注目：高市総理は月例経済報告等に関する関係閣僚会議に出席しました（B_JAPAN）"
   ],
   "implications": [
     "求人広告：景況/規制/AI動向に応じて、配分・訴求軸（給与/働き方/スキル）を微調整する",
@@ -12,78 +12,76 @@
   ],
   "articles": [
     {
-      "id": "2311d667b147",
-      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "id": "1614cbb1c170",
+      "title": "Spot market shifts faster with Google Trends in Ask Advisor.",
       "category": "A_GLOBAL",
       "tags": [],
       "sourceName": "Google Blog",
       "summaryShort": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/ima…",
-      "publishedAtJst": "2026-12-19 01:00 JST"
+      "publishedAtJst": "2026-12-22 02:00 JST"
     },
     {
-      "id": "e6bb2cdc3a69",
-      "title": "高市総理は安全保障関連「三文書」閣議決定等についての会見を行いました",
-      "category": "B_JAPAN",
-      "tags": [
-        "地政学"
-      ],
-      "sourceName": "首相官邸",
-      "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
-      "publishedAtJst": "2026-12-19 03:00 JST"
-    },
-    {
-      "id": "1e5d0f96915c",
-      "title": "臨時閣議の概要／新たな三文書の策定について",
+      "id": "184820bc659e",
+      "title": "閣議の概要について",
       "category": "B_JAPAN",
       "tags": [],
       "sourceName": "首相官邸",
       "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
-      "publishedAtJst": "2026-12-19 03:00 JST"
+      "publishedAtJst": "2026-12-22 18:40 JST"
     },
     {
-      "id": "e86c773126ef",
-      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "id": "2b4c8226334b",
+      "title": "高市総理は月例経済報告等に関する関係閣僚会議に出席しました",
+      "category": "B_JAPAN",
+      "tags": [],
+      "sourceName": "首相官邸",
+      "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
+      "publishedAtJst": "2026-12-22 02:40 JST"
+    },
+    {
+      "id": "a1a890e0b687",
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
       "category": "C_BIZ_AI",
       "tags": [],
       "sourceName": "Hugging Face Blog",
       "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
-      "publishedAtJst": "2026-12-18 14:00 JST"
+      "publishedAtJst": "2026-12-22 03:12 JST"
     },
     {
-      "id": "99a2a8e428f4",
-      "title": "高市総理は令和８年度第３回国と地方の協議の場に出席しました。",
+      "id": "d7185ea5b9e1",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "category": "C_BIZ_AI",
+      "tags": [],
+      "sourceName": "Hugging Face Blog",
+      "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
+      "publishedAtJst": "2026-12-22 02:08 JST"
+    },
+    {
+      "id": "d4ce4af0ee32",
+      "title": "高市総理は政労使の意見交換に出席しました",
       "category": "B_JAPAN",
       "tags": [],
       "sourceName": "首相官邸",
       "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
-      "publishedAtJst": "2026-12-19 01:30 JST"
+      "publishedAtJst": "2026-12-22 01:15 JST"
     },
     {
-      "id": "1c00b0b24721",
-      "title": "内閣官房長官談話を掲載しました",
+      "id": "93f05e706443",
+      "title": "高市総理は第１９回ＧＸ実行会議を開催しました",
       "category": "B_JAPAN",
       "tags": [],
       "sourceName": "首相官邸",
       "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
-      "publishedAtJst": "2026-12-19 01:30 JST"
+      "publishedAtJst": "2026-12-22 00:30 JST"
     },
     {
-      "id": "c7b80a6cf769",
-      "title": "ポール・マーティン元カナダ首相の逝去を受けた高市総理大臣による弔意メッセージの発出",
+      "id": "14a120aa3236",
+      "title": "高市総理は自由民主党・日本成長戦略本部による提言を受け取りました",
       "category": "B_JAPAN",
       "tags": [],
       "sourceName": "首相官邸",
       "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
-      "publishedAtJst": "2026-12-19 01:00 JST"
-    },
-    {
-      "id": "daf583e5f467",
-      "title": "高市総理は政府与党政策懇談会に出席しました",
-      "category": "B_JAPAN",
-      "tags": [],
-      "sourceName": "首相官邸",
-      "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
-      "publishedAtJst": "2026-12-18 23:15 JST"
+      "publishedAtJst": "2026-12-21 20:00 JST"
     }
   ]
 }
