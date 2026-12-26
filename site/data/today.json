@@ -1,9 +1,9 @@
 {
-  "dateKey": "2026-12-25",
+  "dateKey": "2026-12-26",
   "importantPoints": [
-    "最重要：How we’re partnering with Japan’s creative community to build AI responsibly（A_GLOBAL）",
-    "次点：閣議の概要／ゼイディー・イラク首相の訪日について（B_JAPAN）",
-    "注目：経団連審議員会　高市総理ビデオメッセージ（B_JAPAN）"
+    "最重要：高市総理は横綱・大の里関による表敬を受けました（B_JAPAN）",
+    "次点：高市総理は第８回サイバーセキュリティ戦略本部を開催しました（B_JAPAN）",
+    "注目：令和９年度予算案等閣議決定等についての会見を行いました（B_JAPAN）"
   ],
   "implications": [
     "求人広告：景況/規制/AI動向に応じて、配分・訴求軸（給与/働き方/スキル）を微調整する",
@@ -12,15 +12,31 @@
   ],
   "articles": [
     {
-      "id": "c5e78067fca8",
-      "title": "How we’re partnering with Japan’s creative community to build AI responsibly",
-      "category": "A_GLOBAL",
-      "tags": [
-        "生成AI"
-      ],
-      "sourceName": "Google Blog",
-      "summaryShort": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/ima…",
-      "publishedAtJst": "2026-12-23 11:00 JST"
+      "id": "7bea3e606a1c",
+      "title": "高市総理は横綱・大の里関による表敬を受けました",
+      "category": "B_JAPAN",
+      "tags": [],
+      "sourceName": "首相官邸",
+      "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
+      "publishedAtJst": "2026-12-26 00:00 JST"
+    },
+    {
+      "id": "a880179b8cd0",
+      "title": "高市総理は第８回サイバーセキュリティ戦略本部を開催しました",
+      "category": "B_JAPAN",
+      "tags": [],
+      "sourceName": "首相官邸",
+      "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
+      "publishedAtJst": "2026-12-25 23:00 JST"
+    },
+    {
+      "id": "0d9c8a57c1c5",
+      "title": "令和９年度予算案等閣議決定等についての会見を行いました",
+      "category": "B_JAPAN",
+      "tags": [],
+      "sourceName": "首相官邸",
+      "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
+      "publishedAtJst": "2026-12-25 20:30 JST"
     },
     {
       "id": "82f7b0adf008",
@@ -66,24 +82,6 @@
       "sourceName": "首相官邸",
       "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
       "publishedAtJst": "2026-12-25 01:10 JST"
-    },
-    {
-      "id": "3271b756a6b8",
-      "title": "高市総理は沖縄政策協議会に出席しました",
-      "category": "B_JAPAN",
-      "tags": [],
-      "sourceName": "首相官邸",
-      "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
-      "publishedAtJst": "2026-12-25 00:25 JST"
-    },
-    {
-      "id": "553d894849f2",
-      "title": "高市総理は政府与党政策懇談会に出席しました",
-      "category": "B_JAPAN",
-      "tags": [],
-      "sourceName": "首相官邸",
-      "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
-      "publishedAtJst": "2026-12-24 23:20 JST"
     }
   ]
 }
