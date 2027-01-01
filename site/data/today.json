@@ -1,9 +1,9 @@
 {
-  "dateKey": "2026-12-31",
+  "dateKey": "2027-01-01",
   "importantPoints": [
     "最重要：60 of our biggest announcements in 2026（A_GLOBAL）",
-    "次点：高市総理は日本取引所グループ大納会に出席しました（B_JAPAN）",
-    "注目：高市総理は米国によるキューバへの攻撃等についての会見を行いました（B_JAPAN）"
+    "次点：高市内閣総理大臣　令和９年　年頭所感（B_JAPAN）",
+    "注目：高市総理は日本取引所グループ大納会に出席しました（B_JAPAN）"
   ],
   "implications": [
     "求人広告：景況/規制/AI動向に応じて、配分・訴求軸（給与/働き方/スキル）を微調整する",
@@ -23,6 +23,15 @@
       "publishedAtJst": "2026-12-30 00:00 JST"
     },
     {
+      "id": "fe38f7a3467f",
+      "title": "高市内閣総理大臣　令和９年　年頭所感",
+      "category": "B_JAPAN",
+      "tags": [],
+      "sourceName": "首相官邸",
+      "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
+      "publishedAtJst": "2027-01-01 09:00 JST"
+    },
+    {
       "id": "6ab2b87fd955",
       "title": "高市総理は日本取引所グループ大納会に出席しました",
       "category": "B_JAPAN",
@@ -32,49 +41,13 @@
       "publishedAtJst": "2026-12-31 00:30 JST"
     },
     {
-      "id": "7b987dfbfa18",
-      "title": "高市総理は米国によるキューバへの攻撃等についての会見を行いました",
-      "category": "B_JAPAN",
+      "id": "5ad9c8e16bd3",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "category": "C_BIZ_AI",
       "tags": [],
-      "sourceName": "首相官邸",
+      "sourceName": "Hugging Face Blog",
       "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
-      "publishedAtJst": "2026-12-29 03:00 JST"
-    },
-    {
-      "id": "b64b2f8d172b",
-      "title": "高市総理はイスラエル国のガディ・アイゼンコット首相と電話会談を行いました",
-      "category": "B_JAPAN",
-      "tags": [],
-      "sourceName": "首相官邸",
-      "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
-      "publishedAtJst": "2026-12-29 02:30 JST"
-    },
-    {
-      "id": "214d00d09556",
-      "title": "高市総理は髙階新国務大臣に対して辞令交付を行いました",
-      "category": "B_JAPAN",
-      "tags": [],
-      "sourceName": "首相官邸",
-      "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
-      "publishedAtJst": "2026-12-28 23:00 JST"
-    },
-    {
-      "id": "75e4ca80c9d5",
-      "title": "高市内閣この一年",
-      "category": "B_JAPAN",
-      "tags": [],
-      "sourceName": "首相官邸",
-      "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
-      "publishedAtJst": "2026-12-28 21:18 JST"
-    },
-    {
-      "id": "85c3604382a1",
-      "title": "高市総理は関文部科学大臣の辞任等についての会見を行いました",
-      "category": "B_JAPAN",
-      "tags": [],
-      "sourceName": "首相官邸",
-      "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
-      "publishedAtJst": "2026-12-28 20:30 JST"
+      "publishedAtJst": "2026-12-30 09:00 JST"
     },
     {
       "id": "8f5e311dbe36",
@@ -86,6 +59,15 @@
       "sourceName": "Google Blog",
       "summaryShort": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/ima…",
       "publishedAtJst": "2026-12-30 00:00 JST"
+    },
+    {
+      "id": "4079601c7c4d",
+      "title": "Unauthorized exfiltration from a testing environment",
+      "category": "A_GLOBAL",
+      "tags": [],
+      "sourceName": "Google Blog",
+      "summaryShort": "Security teams recently identified unauthorized external access to a s…",
+      "publishedAtJst": "2026-12-29 23:00 JST"
     }
   ]
 }
