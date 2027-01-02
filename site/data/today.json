@@ -1,9 +1,9 @@
 {
-  "dateKey": "2027-01-01",
+  "dateKey": "2027-01-02",
   "importantPoints": [
-    "最重要：60 of our biggest announcements in 2026（A_GLOBAL）",
-    "次点：高市内閣総理大臣　令和９年　年頭所感（B_JAPAN）",
-    "注目：高市総理は日本取引所グループ大納会に出席しました（B_JAPAN）"
+    "最重要：高市内閣総理大臣　令和９年　年頭所感（B_JAPAN）",
+    "次点：高市総理は日本取引所グループ大納会に出席しました（B_JAPAN）",
+    "注目：Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data（C_BIZ_AI）"
   ],
   "implications": [
     "求人広告：景況/規制/AI動向に応じて、配分・訴求軸（給与/働き方/スキル）を微調整する",
@@ -11,17 +11,6 @@
     "BPO：コスト圧力が強い局面ほど、非コア業務の外出し＋自動化で“採用に集中”を作る"
   ],
   "articles": [
-    {
-      "id": "17a126bdef40",
-      "title": "60 of our biggest announcements in 2026",
-      "category": "A_GLOBAL",
-      "tags": [
-        "生成AI"
-      ],
-      "sourceName": "Google Blog",
-      "summaryShort": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/ima…",
-      "publishedAtJst": "2026-12-30 00:00 JST"
-    },
     {
       "id": "fe38f7a3467f",
       "title": "高市内閣総理大臣　令和９年　年頭所感",
@@ -47,27 +36,7 @@
       "tags": [],
       "sourceName": "Hugging Face Blog",
       "summaryShort": "要点は出典リンク参照（公式・一次情報優先）",
-      "publishedAtJst": "2026-12-30 09:00 JST"
-    },
-    {
-      "id": "8f5e311dbe36",
-      "title": "The latest AI news we announced in December 2026",
-      "category": "A_GLOBAL",
-      "tags": [
-        "生成AI"
-      ],
-      "sourceName": "Google Blog",
-      "summaryShort": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/ima…",
-      "publishedAtJst": "2026-12-30 00:00 JST"
-    },
-    {
-      "id": "4079601c7c4d",
-      "title": "Unauthorized exfiltration from a testing environment",
-      "category": "A_GLOBAL",
-      "tags": [],
-      "sourceName": "Google Blog",
-      "summaryShort": "Security teams recently identified unauthorized external access to a s…",
-      "publishedAtJst": "2026-12-29 23:00 JST"
+      "publishedAtJst": "2026-12-31 09:00 JST"
     }
   ]
 }
